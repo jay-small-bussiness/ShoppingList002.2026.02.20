@@ -1,0 +1,1143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\viewmodels\\voicesearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\viewmodels\\voicesearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\shoppinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\shoppinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\candidatelistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\candidatelistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\icandidatelistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\icandidatelistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\sync\\syncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\sync\\syncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\shoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\shoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\ishoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\ishoppinglistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\viewmodels\\candidatelistpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\viewmodels\\candidatelistpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\sync\\shoppinglistapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\sync\\shoppinglistapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dbmodels\\shoppinglistitemdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dbmodels\\shoppinglistitemdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\icolormasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\icolormasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\colormasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\colormasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dbmodels\\candidatecategorydbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dbmodels\\candidatecategorydbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\candidatedataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\candidatedataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\sync\\synccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\sync\\synccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\activitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\activitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dbmodels\\activitylogdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dbmodels\\activitylogdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dbmodels\\candidatelistitemdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dbmodels\\candidatelistitemdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\enums\\shoppinglistitemsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\enums\\shoppinglistitemsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\results\\additemresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\results\\additemresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\converters\\shoppinglistconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\converters\\shoppinglistconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dto\\shoppinglistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dto\\shoppinglistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dto\\shoppinglistpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dto\\shoppinglistpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\converters\\shoppinglistmodelconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\converters\\shoppinglistmodelconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dto\\synccontextdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dto\\synccontextdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\splashpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\splashpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\uimodels\\shoppinglistuimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\uimodels\\shoppinglistuimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\viewmodels\\shoppinglistpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\viewmodels\\shoppinglistpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\databasemigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\databasemigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\dbmodels\\shoppinglistitem_workdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\dbmodels\\shoppinglistitem_workdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\ishoppinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\ishoppinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\shoppinglist002.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\shoppinglist002.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\sync\\authapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\sync\\authapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\candidatelistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\candidatelistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\shoppinglistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\shoppinglistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\candidatelistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\candidatelistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\sync\\iauthapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\sync\\iauthapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\candidatecategorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\candidatecategorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\shoppinglistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\shoppinglistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\viewmodels\\candidatecategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\viewmodels\\candidatecategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\candidatecategorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\candidatecategorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.147\\tools\\Xamarin.Android.Common.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\voicesearchpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\voicesearchpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\voiceaddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\voiceaddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\voiceaddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\voiceaddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\voicesearchpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\voicesearchpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\initializationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\initializationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\models\\uimodels\\candidatecategoryuimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\models\\uimodels\\candidatecategoryuimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\icandidatedataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\icandidatedataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\androidkanaservice\\androiduserdictservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\androidkanaservice\\androiduserdictservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\platforms\\android\\androidkanabridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\platforms\\android\\androidkanabridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\services\\androidkanaservice\\userdictservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\services\\androidkanaservice\\userdictservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\viewmodels\\voiceaddviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\viewmodels\\voiceaddviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\views\\splashpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\views\\splashpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\viewmodels\\base\\basevoiceaddviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\viewmodels\\base\\basevoiceaddviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\messages\\navigationthemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\messages\\navigationthemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|c:\\users\\jaysm\\source\\repos\\shoppinglist002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\shoppinglist002\\messages\\inavigationthemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA9338F-C91F-4B0F-8176-97D784F10683}|ShoppingList002\\ShoppingList002.csproj|solutionrelative:shoppinglist002\\messages\\inavigationthemeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jaysm\\source\\repos\\ShoppingList002\\ShoppingList002\\obj\\Generated\\CommunityToolkit.Mvvm.SourceGenerators\\CommunityToolkit.Mvvm.SourceGenerators.RelayCommandGenerator\\ShoppingList002.ViewModels.Base.BaseVoiceAddViewModel.StopListeningAsync.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShoppingListApiService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\ShoppingListApiService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\Sync\\ShoppingListApiService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\ShoppingListApiService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\Sync\\ShoppingListApiService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAADwvwcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T06:19:19.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IShoppingListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\IShoppingListRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\IShoppingListRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\IShoppingListRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\IShoppingListRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:36:08.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CandidateListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\CandidateListRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\CandidateListRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\CandidateListRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\CandidateListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T23:31:03.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShoppingListService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\ShoppingListService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\ShoppingListService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\ShoppingListService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\ShoppingListService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T10:38:29.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\MauiProgram.cs",
+              "RelativeToolTip": "ShoppingList002\\MauiProgram.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAABFwF8AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:44:57.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoiceSearchViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\VoiceSearchViewModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\ViewModels\\VoiceSearchViewModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\VoiceSearchViewModel.cs",
+              "RelativeToolTip": "ShoppingList002\\ViewModels\\VoiceSearchViewModel.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAqwOIBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:09:03.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IDatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\IDatabaseService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\IDatabaseService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\IDatabaseService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\IDatabaseService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:15:02.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICandidateListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ICandidateListRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\ICandidateListRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ICandidateListRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\ICandidateListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T13:34:27.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SyncService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\SyncService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\Sync\\SyncService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\SyncService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\Sync\\SyncService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T07:35:22.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShoppingListItemDbModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\ShoppingListItemDbModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\DbModels\\ShoppingListItemDbModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\ShoppingListItemDbModel.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\DbModels\\ShoppingListItemDbModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:17:17.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAAMCAAAAAAAAAAAiwAkCAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T13:36:25.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CandidateListPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\CandidateListPageViewModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\ViewModels\\CandidateListPageViewModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\CandidateListPageViewModel.cs",
+              "RelativeToolTip": "ShoppingList002\\ViewModels\\CandidateListPageViewModel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA6wCoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T00:58:51.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShoppingListRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ShoppingListRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\ShoppingListRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ShoppingListRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\ShoppingListRepository.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwGUAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T06:15:00.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IColorMasterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\IColorMasterRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\IColorMasterRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\IColorMasterRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\IColorMasterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T13:17:35.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ColorMasterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ColorMasterRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\ColorMasterRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ColorMasterRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\ColorMasterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T13:13:05.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICategoriesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ICategoriesRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\ICategoriesRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\ICategoriesRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\ICategoriesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T00:01:18.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoriesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\CategoriesRepository.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Repositories\\CategoriesRepository.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Repositories\\CategoriesRepository.cs",
+              "RelativeToolTip": "ShoppingList002\\Repositories\\CategoriesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T23:59:58.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CandidateCategoryDbModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\CandidateCategoryDbModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\DbModels\\CandidateCategoryDbModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\CandidateCategoryDbModel.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\DbModels\\CandidateCategoryDbModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:23:39.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CandidateDataService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\CandidateDataService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\CandidateDataService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\CandidateDataService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\CandidateDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T21:14:41.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SyncContext.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Sync\\SyncContext.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\Sync\\SyncContext.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Sync\\SyncContext.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\Sync\\SyncContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:29:04.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ActivityLogService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\ActivityLogService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\ActivityLogService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\ActivityLogService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\ActivityLogService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAABVwAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T06:15:50.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ActivityLogDbModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\ActivityLogDbModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\DbModels\\ActivityLogDbModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\ActivityLogDbModel.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\DbModels\\ActivityLogDbModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:39:43.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CandidateListItemDbModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\CandidateListItemDbModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\DbModels\\CandidateListItemDbModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\CandidateListItemDbModel.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\DbModels\\CandidateListItemDbModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABFwAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T09:53:37.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddItemResult.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Results\\AddItemResult.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\Results\\AddItemResult.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Results\\AddItemResult.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\Results\\AddItemResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:28:38.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ShoppingListItemSource.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Enums\\ShoppingListItemSource.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\Enums\\ShoppingListItemSource.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Enums\\ShoppingListItemSource.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\Enums\\ShoppingListItemSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:31:11.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShoppingListConverter.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Converters\\ShoppingListConverter.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\Converters\\ShoppingListConverter.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Converters\\ShoppingListConverter.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\Converters\\ShoppingListConverter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:31:18.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ShoppingListPostDto.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Dto\\ShoppingListPostDto.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\Dto\\ShoppingListPostDto.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Dto\\ShoppingListPostDto.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\Dto\\ShoppingListPostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:25:10.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ShoppingListDto.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Dto\\ShoppingListDto.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\Dto\\ShoppingListDto.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Dto\\ShoppingListDto.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\Dto\\ShoppingListDto.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwCUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:20:37.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ShoppingListModelConverter.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Converters\\ShoppingListModelConverter.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\Converters\\ShoppingListModelConverter.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Converters\\ShoppingListModelConverter.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\Converters\\ShoppingListModelConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:37:53.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SyncContextDto.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Dto\\SyncContextDto.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\Dto\\SyncContextDto.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\Dto\\SyncContextDto.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\Dto\\SyncContextDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:37:56.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ShoppingListUiModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\UiModels\\ShoppingListUiModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\UiModels\\ShoppingListUiModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\UiModels\\ShoppingListUiModel.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\UiModels\\ShoppingListUiModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T09:58:46.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CandidateService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\CandidateService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\CandidateService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\CandidateService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\CandidateService.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAASwBgBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:40:44.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SplashPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\SplashPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\SplashPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\SplashPage.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\Views\\SplashPage.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAASwCsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T01:47:29.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ShoppingListPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\ShoppingListPageViewModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\ViewModels\\ShoppingListPageViewModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\ShoppingListPageViewModel.cs",
+              "RelativeToolTip": "ShoppingList002\\ViewModels\\ShoppingListPageViewModel.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAnwD0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:59:58.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DatabaseMigration.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\DatabaseMigration.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\DatabaseMigration.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\DatabaseMigration.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\DatabaseMigration.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAowHAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:20:30.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IShoppingListService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\IShoppingListService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\IShoppingListService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\IShoppingListService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\IShoppingListService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA5wAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:51:14.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ShoppingListItem_WorkDbModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\ShoppingListItem_WorkDbModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\DbModels\\ShoppingListItem_WorkDbModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\DbModels\\ShoppingListItem_WorkDbModel.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\DbModels\\ShoppingListItem_WorkDbModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAowBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T01:28:39.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ShoppingList002.csproj",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ShoppingList002.csproj",
+              "RelativeDocumentMoniker": "ShoppingList002\\ShoppingList002.csproj",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ShoppingList002.csproj",
+              "RelativeToolTip": "ShoppingList002\\ShoppingList002.csproj",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAMwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-19T11:43:34.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuthApiService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\AuthApiService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\Sync\\AuthApiService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\AuthApiService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\Sync\\AuthApiService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAD4vw4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:36:49.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CandidateListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateListPage.xaml",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\CandidateListPage.xaml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateListPage.xaml",
+              "RelativeToolTip": "ShoppingList002\\Views\\CandidateListPage.xaml",
+              "ViewState": "AgIAACgAAAAAAAAAAEBqwD0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T00:16:58.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ShoppingListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\ShoppingListPage.xaml",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\ShoppingListPage.xaml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\ShoppingListPage.xaml",
+              "RelativeToolTip": "ShoppingList002\\Views\\ShoppingListPage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAEBqwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-21T10:59:44.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CandidateListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateListPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\CandidateListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateListPage.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\Views\\CandidateListPage.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:43:19.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IAuthApiService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\IAuthApiService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\Sync\\IAuthApiService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\Sync\\IAuthApiService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\Sync\\IAuthApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:37:20.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CandidateCategoryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateCategoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\CandidateCategoryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateCategoryPage.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\Views\\CandidateCategoryPage.xaml.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAjwIAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:42:34.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ShoppingListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\ShoppingListPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\ShoppingListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\ShoppingListPage.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\Views\\ShoppingListPage.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowBYAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T01:12:48.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CandidateCategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\CandidateCategoryViewModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\ViewModels\\CandidateCategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\CandidateCategoryViewModel.cs",
+              "RelativeToolTip": "ShoppingList002\\ViewModels\\CandidateCategoryViewModel.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAwLQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:33:39.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CandidateCategoryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateCategoryPage.xaml",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\CandidateCategoryPage.xaml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\CandidateCategoryPage.xaml",
+              "RelativeToolTip": "ShoppingList002\\Views\\CandidateCategoryPage.xaml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAMwDAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-12T05:33:14.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\MainPage.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:57:19.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\App.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\App.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAMwBcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T12:07:10.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "DialogService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\DialogService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\DialogService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\DialogService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\DialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:56:56.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Xamarin.Android.Common.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.147\\tools\\Xamarin.Android.Common.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.147\\tools\\Xamarin.Android.Common.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.147\\tools\\Xamarin.Android.Common.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\34.0.147\\tools\\Xamarin.Android.Common.targets",
+              "ViewState": "AgIAAA8KAAAAAAAAAAAlwB0KAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-28T21:33:16.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "ShoppingList002\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "ShoppingList002\\Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-24T10:08:38.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IDialogService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\IDialogService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\IDialogService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\IDialogService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\IDialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:57:33.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "VoiceSearchPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceSearchPage.xaml",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\VoiceSearchPage.xaml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceSearchPage.xaml",
+              "RelativeToolTip": "ShoppingList002\\Views\\VoiceSearchPage.xaml",
+              "ViewState": "AgIAACsAAAAAAAAAAAB1wEMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T06:40:47.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "VoiceSearchPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceSearchPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\VoiceSearchPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceSearchPage.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\Views\\VoiceSearchPage.xaml.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAB1wGAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T06:40:56.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "VoiceAddPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceAddPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\VoiceAddPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceAddPage.xaml.cs",
+              "RelativeToolTip": "ShoppingList002\\Views\\VoiceAddPage.xaml.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAB1wEwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:22:16.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "VoiceAddPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceAddPage.xaml",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\VoiceAddPage.xaml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\VoiceAddPage.xaml",
+              "RelativeToolTip": "ShoppingList002\\Views\\VoiceAddPage.xaml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwDYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T23:52:01.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "InitializationService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\InitializationService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\InitializationService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\InitializationService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\InitializationService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAIwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T12:09:38.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\AppShell.xaml",
+              "RelativeDocumentMoniker": "ShoppingList002\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\AppShell.xaml",
+              "RelativeToolTip": "ShoppingList002\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-25T11:06:47.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "CandidateCategoryUiModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\UiModels\\CandidateCategoryUiModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Models\\UiModels\\CandidateCategoryUiModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Models\\UiModels\\CandidateCategoryUiModel.cs",
+              "RelativeToolTip": "ShoppingList002\\Models\\UiModels\\CandidateCategoryUiModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:38:01.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ICandidateDataService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\ICandidateDataService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\ICandidateDataService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\ICandidateDataService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\ICandidateDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T21:15:32.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "UserDictService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\AndroidKanaService\\UserDictService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\AndroidKanaService\\UserDictService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\AndroidKanaService\\UserDictService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\AndroidKanaService\\UserDictService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T13:31:08.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AndroidUserDictService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\AndroidKanaService\\AndroidUserDictService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Services\\AndroidKanaService\\AndroidUserDictService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Services\\AndroidKanaService\\AndroidUserDictService.cs",
+              "RelativeToolTip": "ShoppingList002\\Services\\AndroidKanaService\\AndroidUserDictService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T13:32:03.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "AndroidKanaBridge.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Platforms\\Android\\AndroidKanaBridge.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Platforms\\Android\\AndroidKanaBridge.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Platforms\\Android\\AndroidKanaBridge.cs",
+              "RelativeToolTip": "ShoppingList002\\Platforms\\Android\\AndroidKanaBridge.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T13:34:54.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "VoiceAddViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\VoiceAddViewModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\ViewModels\\VoiceAddViewModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\VoiceAddViewModel.cs",
+              "RelativeToolTip": "ShoppingList002\\ViewModels\\VoiceAddViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:08:57.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "SplashPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\SplashPage.xaml",
+              "RelativeDocumentMoniker": "ShoppingList002\\Views\\SplashPage.xaml",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Views\\SplashPage.xaml",
+              "RelativeToolTip": "ShoppingList002\\Views\\SplashPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-22T01:47:25.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "BaseVoiceAddViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\Base\\BaseVoiceAddViewModel.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\ViewModels\\Base\\BaseVoiceAddViewModel.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\ViewModels\\Base\\BaseVoiceAddViewModel.cs",
+              "RelativeToolTip": "ShoppingList002\\ViewModels\\Base\\BaseVoiceAddViewModel.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAqwJwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:08:46.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "NavigationThemeService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Messages\\NavigationThemeService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Messages\\NavigationThemeService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Messages\\NavigationThemeService.cs",
+              "RelativeToolTip": "ShoppingList002\\Messages\\NavigationThemeService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T23:59:24.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "INavigationThemeService.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Messages\\INavigationThemeService.cs",
+              "RelativeDocumentMoniker": "ShoppingList002\\Messages\\INavigationThemeService.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002_20260121\u30EA\u30DD\u30B8\u30C8\u30EA\u5316\u7740\u624B\\ShoppingList002\\Messages\\INavigationThemeService.cs",
+              "RelativeToolTip": "ShoppingList002\\Messages\\INavigationThemeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T23:58:45.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ShoppingList002.ViewModels.Base.BaseVoiceAddViewModel.StopListeningAsync.g.cs",
+              "DocumentMoniker": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002\\ShoppingList002\\obj\\Generated\\CommunityToolkit.Mvvm.SourceGenerators\\CommunityToolkit.Mvvm.SourceGenerators.RelayCommandGenerator\\ShoppingList002.ViewModels.Base.BaseVoiceAddViewModel.StopListeningAsync.g.cs",
+              "RelativeDocumentMoniker": "..\\ShoppingList002\\ShoppingList002\\obj\\Generated\\CommunityToolkit.Mvvm.SourceGenerators\\CommunityToolkit.Mvvm.SourceGenerators.RelayCommandGenerator\\ShoppingList002.ViewModels.Base.BaseVoiceAddViewModel.StopListeningAsync.g.cs",
+              "ToolTip": "C:\\Users\\jaysm\\source\\repos\\ShoppingList002\\ShoppingList002\\obj\\Generated\\CommunityToolkit.Mvvm.SourceGenerators\\CommunityToolkit.Mvvm.SourceGenerators.RelayCommandGenerator\\ShoppingList002.ViewModels.Base.BaseVoiceAddViewModel.StopListeningAsync.g.cs",
+              "RelativeToolTip": "..\\ShoppingList002\\ShoppingList002\\obj\\Generated\\CommunityToolkit.Mvvm.SourceGenerators\\CommunityToolkit.Mvvm.SourceGenerators.RelayCommandGenerator\\ShoppingList002.ViewModels.Base.BaseVoiceAddViewModel.StopListeningAsync.g.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwA4AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:34:59.209Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
